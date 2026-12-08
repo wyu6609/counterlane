@@ -29,4 +29,13 @@
 - Payment processing, scale integration, refunds, multi-staff roles, category-specific tax and realtime updates are outside this version.
 - The optional Supabase provider's real email confirmation and password-reset delivery require a provisioned project and SMTP configuration; these were not live-tested.
 
-Publication and hosted sign-in results are recorded after deployment.
+## Hosted verification
+
+- GitHub Actions run 48118460612 passed locked installation, lint, type checks, all 13 tests, production build and Pages deployment.
+- Opened https://wyu6609.github.io/counterlane/ in the browser. Styles, original product artwork and all 20 starter products loaded under the repository path.
+- Opened Catalog, refreshed its direct `/#/catalog` link, re-entered the sample workspace and confirmed Catalog remained the selected view.
+- Published the private app at https://counterlane-private.khakisardine3.chatgpt.site. Confirmed the live `DB` binding and `merchants`, `products`, and `sales` tables.
+- Verified that an anonymous visit requires sign-in and that a signed-in non-owner receives 403. The private site remains restricted to its owning account.
+- The verified owner account uses Sign in with Apple. Apple requires the owner to complete authentication, so authenticated cloud onboarding and CRUD have not yet been browser-verified. API ownership and checkout are covered by the SQLite integration tests above.
+- Barcode-photo upload testing was blocked by the browser extension's file-access setting. Photo decoding and physical camera scanning remain unverified on a real device.
+
